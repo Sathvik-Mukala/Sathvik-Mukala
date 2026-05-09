@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Sathvik 👋
 
-<!--
-**Sathvik-Mukala/Sathvik-Mukala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI & ML) Student  
+💻 Full Stack Developer  
+🚀 Passionate about AI & Web Development  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- JavaScript
+- Python
+- HTML
+- CSS
+- Node.js
+- Express.js
+- MySQL
+- Git & GitHub
+
+---
+
+## Projects
+
+### koushyahere-website for a content creator
+Website for an instagram influencer
+### Nutrition Tracker
+This project presents the design and development of a Food Nutrition Checker Website
+### QR Code Generator
+Backend application for generating QR codes.
+### GameZone
+Has 4 games in a website includes simon memory,drumkit,etc.
+
+### Personal Portfolio Website
+Responsive portfolio website showcasing projects and skills.
+
+---
+
+## Achievements
+🏆 Innovasia 2K25 – National Level Selection  
+🏆 Smart India Hackathon 2K24 Participant
+
+---
+
+## Contact
+📧 sathvikmukala27@gmail.com
